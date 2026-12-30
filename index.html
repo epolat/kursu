@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kürsü: ALES Soru ve Deneme</title>
+<meta name="description" content="ALES için gerçek sınav düzeninde deneme, adım adım çözümlü soru bankası. Sorular tekrar etmez. Reklamsız, abonelik yok.">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 108 108' xmlns='http://www.w3.org/2000/svg'><rect width='108' height='108' rx='24' fill='%231F4E79'/><rect x='30' y='22' width='22.5' height='12' rx='2' fill='%23FCE7B0'/><rect x='55.5' y='22' width='22.5' height='12' rx='2' fill='%23FCE7B0'/><rect x='52' y='21' width='4' height='14' rx='1.5' fill='%23F2C14E'/><rect x='22' y='36' width='64' height='8' rx='3' fill='%23F2C14E'/><rect x='40' y='44' width='28' height='5' rx='1.5' fill='%23F2C14E'/><rect x='45' y='48' width='18' height='32' rx='2.5' fill='%23F2C14E'/><rect x='32' y='79' width='44' height='8' rx='3' fill='%23F2C14E'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#111827,#e6eaf2);--soft:light-dark(#4b5563,#a3acbd);--rule:light-dark(#e2e6ee,#252d40);--blue:light-dark(#1f4e8c,#93b4e6);--bluebg:light-dark(#e8eef8,#111c33);--amber:light-dark(#b45309,#fbbf24);--no:light-dark(#c2410c,#fb8a5c);--panel:light-dark(#f6f8fb,#121a2c)}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+.read{max-width:68ch}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--blue);text-decoration:none}
+.brand svg{width:30px;height:30px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a,a{color:var(--blue)}nav a{text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 12px}
+.lead{font-size:19px;color:var(--soft);margin:0;max-width:60ch}
+.lead b{color:var(--ink)}
+.date{font-size:14px;color:var(--soft);margin-top:14px}
+h2{font-size:22px;letter-spacing:-.01em;line-height:1.25;margin:44px 0 10px}
+h3{font-size:17px;margin:26px 0 6px}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:0 0 14px}
+li{margin-bottom:6px}
+.scroll{overflow-x:auto;margin:6px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--soft)}
+td:first-child{font-weight:600}
+.note{background:var(--panel);border-left:3px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:8px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:18px}
+.card b{display:block;margin-bottom:4px}
+.card span{color:var(--soft);font-size:15px}
+.pill{display:inline-block;background:var(--bluebg);color:var(--blue);font-size:14px;font-weight:500;padding:6px 11px;border-radius:999px;margin:0 6px 8px 0}
+details{border-bottom:1px solid var(--rule);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+details p,details ul{margin-top:10px}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="top"><a class="brand" href="./">
+      <svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="24" fill="#1F4E79"/><rect x="30" y="22" width="22.5" height="12" rx="2" fill="#FCE7B0"/><rect x="55.5" y="22" width="22.5" height="12" rx="2" fill="#FCE7B0"/><rect x="52" y="21" width="4" height="14" rx="1.5" fill="#F2C14E"/><rect x="22" y="36" width="64" height="8" rx="3" fill="#F2C14E"/><rect x="40" y="44" width="28" height="5" rx="1.5" fill="#F2C14E"/><rect x="45" y="48" width="18" height="32" rx="2.5" fill="#F2C14E"/><rect x="32" y="79" width="44" height="8" rx="3" fill="#F2C14E"/></svg>
+      Kürsü
+    </a><nav><a href="./">Uygulama</a><a href="./gizlilik/">Gizlilik politikası</a><a href="./destek/">Destek</a></nav></div>
+    <h1>ALES'e cebinden hazırlan</h1>
+    <p class="lead"><b>100 soru, 150 dakika:</b> ALES düzeninde Sayısal ve Sözel deneme sınavları, her sorunun adım adım çözüldüğü bölüm bölüm çalışma. Hesap yok, reklam yok, internet gerekmez.</p>
+  </div>
+</header>
+<main class="band" style="padding-top:0">
+  <div class="wrap read">
+    <p><a href="https://play.google.com/store/apps/details?id=com.kursuales.app"><b>Google Play'den indir</b></a> · Reklamsız · Abonelik yok · İnternet gerekmez</p>
+    <div class="cards">
+      <div class="card"><b>ALES düzeninde tam deneme</b><span>100 soru, 150 dakika: Sayısal Testi 50, Sözel Testi 50 soru; 4 yanlış 1 doğruyu götürür.</span></div>
+      <div class="card"><b>Soru tekrar etmez</b><span>Her denemede ve çalışmada daha önce görmediğin sorular gelir; bankadaki sorular bitmeden aynı soruyla karşılaşmazsın.</span></div>
+      <div class="card"><b>Adım adım çözüm</b><span>Her cevaptan sonra doğru şık ve çözüm yolu gösterilir; sözel mantık ve tablo soruları ALES'teki gibi ortak metinli gelir.</span></div>
+      <div class="card"><b>Net karnesi</b><span>Deneme sonunda Sayısal ve Sözel netini, bölüm bölüm doğru-yanlışını görürsün.</span></div>
+    </div>
+    <h2>ALES (ÖSYM 2026 kılavuzu)</h2>
+    <ul>
+      <li>100 soru (Sayısal Testi 50, Sözel Testi 50), 150 dakika, beş seçenek.</li>
+      <li>Her testte doğru sayısından yanlış sayısının dörtte biri çıkarılır; netler standart puana çevrilerek Sayısal, Sözel ve Eşit Ağırlık puanları hesaplanır.</li>
+      <li>Bölümler: sayılar ve işlem, problemler, tablo ve grafik yorumu, sayısal mantık, geometri; sözcük ve cümlede anlam, paragrafta yapı, paragraf, uzun parça, sözel mantık.</li>
+    </ul>
+    <h2>Sorular nereden geliyor?</h2>
+    <p>Kürsü'deki sorular ÖSYM sınav soruları değildir. Tüm sorular ALES'in test yapısı ve soru türleri esas alınarak özgün olarak yazılmıştır. Sayısal ve sözel mantık sorularının her birinin cevabı bilgisayarla bağımsız olarak yeniden hesaplanıp doğrulanmıştır. ÖSYM'nin yayımladığı soru kitapçıklarına <a href="https://www.osym.gov.tr/">ÖSYM'nin internet sitesinden</a> ulaşabilirsiniz.</p>
+    <div class="note">Kürsü bağımsız bir çalışma uygulamasıdır; ÖSYM veya herhangi bir kamu kurumu ile bağlantısı yoktur.</div>
+    <h2>Fiyat</h2>
+    <p>Ücretsiz sürümde 1 mini deneme (40 soru) ve günde 10 çalışma sorusu açıktır. Pro, tek seferlik ödemeyle sınırsız tam ve mini denemeyi, tüm soru bankasını, Yanlışlarım ve Sonuçlarım ekranlarını açar. Abonelik ve reklam yoktur.</p>
+  </div>
+</main>
+<footer class="band">
+  <div class="wrap">Kürsü: ALES Soru ve Deneme · Geliştirici: İbrahim Emre Polat · <a href="mailto:info@e-polat.dev">info@e-polat.dev</a> · Son güncelleme 31 Aralık 2026</div>
+</footer>
+</body>
+</html>
